@@ -60,35 +60,6 @@ watch(() => route.hash, expandStepForHash)
   white-space: nowrap;
 }
 
-.approach-cards {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 12px;
-  margin: 20px 0;
-}
-
-.approach-card h3,
-.approach-card p {
-  margin: 0;
-}
-
-.approach-card h3 {
-  font-size: 16px;
-  line-height: 1.5;
-}
-
-.approach-card--coach {
-  border-left: 3px solid var(--vp-c-brand-1);
-  background: var(--vp-c-brand-soft);
-}
-
-.approach-tagline {
-  color: var(--vp-c-text-1);
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.5;
-}
-
 .section-caption {
   margin-top: -8px;
   color: var(--vp-c-text-2);
@@ -222,13 +193,6 @@ watch(() => route.hash, expandStepForHash)
   margin-bottom: 0;
 }
 
-.coach-panel + h3 {
-  margin-top: 24px;
-  padding-top: 20px;
-  border-top: 1px solid var(--vp-c-divider);
-  font-size: 16px;
-}
-
 .skill-download-card {
   align-items: center;
   justify-content: space-between;
@@ -336,35 +300,11 @@ Define a clear **12-month AI aspiration** and turn one initiative into a focused
 <span>2 optional extra steps</span>
 </div>
 
-## Choose how to work
-
-### Give Cowork a workshop playbook
+## Work with AI Impact Coach
 
 A **skill** is a reusable set of instructions that tells Cowork how to handle a specific task. The **AI Impact Coach** skill provides the workshop structure: it asks focused questions, helps refine your thinking, and builds your plan from the decisions you confirm.
 
-The Option A requests call the coach skill by name instead of repeating its full instructions. Once the coach is active, reply naturally to its questions. You still supply the business context and make the decisions.
-
-<div class="approach-cards">
-
-<div class="demo-card approach-card approach-card--coach">
-
-<h3 class="demo-card-title">Option A - Use AI Impact Coach</h3>
-<p class="approach-tagline">Let Cowork guide the conversation.</p>
-<p class="demo-card-desc">Upload AI Impact Coach once, start a new task, and use the named request shown in each step. The coach helps develop your answers and carries confirmed decisions forward within your workshop task.</p>
-
-</div>
-
-<div class="demo-card approach-card">
-
-<h3 class="demo-card-title">Option B - Use the sample prompts</h3>
-<p class="approach-tagline">You guide the conversation with Copilot.</p>
-<p class="demo-card-desc">No coach setup needed. Lead the conversation in your own words, or use the sample prompts as a starting point. Refine Copilot's responses and collect your chosen outputs in your preferred document.</p>
-
-</div>
-
-</div>
-
-**Choose one approach per step. You don't need to do both.** You can switch approaches at any time.
+Use the request in each step to call the skill by name. Reply naturally to the coach's questions. You supply the business context and make the decisions, and the coach carries those decisions forward in the same Cowork task.
 
 <div class="callout-bubble">
 <p><strong>Tip: the more you share, the better your plan.</strong><br>
@@ -380,16 +320,13 @@ Select a step title to expand its instructions.
 
     ![Cowork task](./Media/cowork-home.png)
 
-<div class="completion-callout" role="note" aria-labelledby="your-core-workshop-is-complete">
+<div class="completion-callout" role="note">
 
-## Note: 
-**Use one Cowork task for the entire workshop**. If you're using the coach, install the skill before starting a new task.
+**Use one Cowork task for the entire workshop.** Install the skill before you start the task.
 
 </div>
 
-### Set up the coach (only if you plan to use it)
-
-If you aren't using the coach, skip this setup and [start Step 1](#step-1-name-the-problem).
+### Install the AI Impact Coach skill
 
 <div class="callout-bubble skill-download-card">
 <p><strong>AI Impact Coach</strong><br>Download, then upload the file to install the <code>ai-impact-coach</code> skill in Cowork.</p>
@@ -414,7 +351,7 @@ If you aren't using the coach, skip this setup and [start Step 1](#step-1-name-t
 
     ![Upload skill file](./Media/upload-skill.png)
 
-1. Once the skill is installed, return to **Cowork** and start a **new task** for the workshop. Use the request shown in **Option A**, including the skill name, to start the coach.
+1. Once the skill is installed, return to **Cowork** and start a **new task** for the workshop. Send the request in [Step 1](#step-1-name-the-problem) to start the coach.
 
     <div class="callout-bubble">
     <p><strong>A new task is required after installation.</strong><br>Tasks that were already running will not load the newly installed skill. Use the new task for the rest of the workshop. If you already completed any steps, copy your earlier decisions into it.</p>
@@ -441,7 +378,7 @@ Start with a business problem your area is actually facing. A rough description 
 
 <div class="coach-panel">
 
-### Option A - Use AI Impact Coach
+### Use AI Impact Coach
 
 Send this request in your workshop task:
 
@@ -449,26 +386,9 @@ Send this request in your workshop task:
 Use the ai-impact-coach skill to clarify my business problem.
 ```
 
-Share your business unit or function and a problem affecting its outcomes. Confirm the coach's wording, then [continue to Step 2](#step-2-define-your-ai-aspiration-12-month). **Skip Option B.**
+Share your business unit or function and a problem affecting its outcomes. Confirm the coach's wording, then [continue to Step 2](#step-2-define-your-ai-aspiration-12-month).
 
 </div>
-
-### Option B - Use the sample prompts
-
-Fill in the brackets and send this prompt. Rough answers are fine.
-
-```text
-In [business unit or function], we're struggling with [describe the problem].
-
-I'd like a short, clear problem statement that explains what's happening
-and why it matters to the business. If you need more context, ask me
-rather than making assumptions.
-
-Focus on organization-level outcomes — not individual productivity.
-Let's understand the problem before exploring AI solutions.
-```
-
-Confirm or refine the wording, then record your business problem.
 
 <details>
 <summary>Not sure how to describe the problem?</summary>
@@ -496,31 +416,15 @@ Define what better would look like for your business unit, function, or organiza
 
 <div class="coach-panel">
 
-### Option A - Use AI Impact Coach
+### Use AI Impact Coach
 
 ```text
 Use the ai-impact-coach skill to define my 12-month aspiration.
 ```
 
-Refine the aspiration if needed and choose one metric that would show meaningful progress, then [continue to Step 3](#step-3-identify-your-ai-initiatives). **Skip Option B.**
+Refine the aspiration if needed and choose one metric that would show meaningful progress, then [continue to Step 3](#step-3-identify-your-ai-initiatives).
 
 </div>
-
-### Option B - Use the sample prompts
-
-Continue in the same workshop task. If you are starting at this step, share a short description of your business problem first.
-
-```text
-Using the business problem we just clarified, draft:
-- A clear, one-sentence 12-month AI aspiration
-- Two possible success metrics
-
-Focus on organization-level outcomes — not individual productivity.
-Focus on the business outcome, not deploying a tool.
-Do not invent baselines or targets.
-```
-
-Refine the aspiration if needed and choose **one primary metric**. Record both.
 
 </div>
 
@@ -541,33 +445,15 @@ This is where you consider the systems or tools the work runs in. If you don't k
 
 <div class="coach-panel">
 
-### Option A - Use AI Impact Coach
+### Use AI Impact Coach
 
 ```text
 Use the ai-impact-coach skill to identify initiatives.
 ```
 
-Share the systems or tools involved if the coach asks. Confirm one existing initiative and one new opportunity, then [continue to Step 4](#step-4-prioritize-your-focus). **Skip Option B.**
+Share the systems or tools involved if the coach asks. Confirm one existing initiative and one new opportunity, then [continue to Step 4](#step-4-prioritize-your-focus).
 
 </div>
-
-### Option B - Use the sample prompts
-
-```text
-Based on this AI aspiration:
-[paste your aspiration]
-
-The work runs in [systems or tools, or "not sure"].
-An effort already in motion is [existing effort, if known].
-
-Suggest 2–3 practical AI initiatives that could help achieve this outcome.
-Use Microsoft AI capabilities that fit these systems without replacing them.
-If the systems are unknown, keep technology suggestions high level.
-Distinguish between building on an existing effort and a new opportunity.
-If the existing effort is unknown, label any assumption for me to confirm.
-```
-
-Choose one existing initiative and one new opportunity. Record a name and one-sentence description for each.
 
 </div>
 
@@ -588,29 +474,15 @@ Choose the initiative most likely to deliver measurable value in 90 days, not th
 
 <div class="coach-panel">
 
-### Option A - Use AI Impact Coach
+### Use AI Impact Coach
 
 ```text
 Use the ai-impact-coach skill to prioritize my focus.
 ```
 
-Confirm your chosen initiative and what you will leave out of scope, then [continue to Step 5](#step-5-design-your-90-day-plan). **Skip Option B.**
+Confirm your chosen initiative, the biggest risk and its mitigation, and what you'll leave out of scope. Then [continue to Step 5](#step-5-design-your-90-day-plan).
 
 </div>
-
-### Option B - Use the sample prompts
-
-```text
-Given my aspiration, primary metric, and two initiatives:
-[paste your confirmed notes]
-
-Identify the biggest gap or risk and one way to mitigate it.
-Recommend the initiative most likely to deliver measurable value
-in the next 90 days, and explain why.
-Suggest a clear out-of-scope line to keep the pilot small.
-```
-
-Make the final choice yourself. Record your chosen initiative, main risk, mitigation, and what you will not tackle in the first 90 days.
 
 </div>
 
@@ -627,11 +499,11 @@ Make the final choice yourself. Record your chosen initiative, main risk, mitiga
 
 **Finish this step with:** a saved five-section 90-day plan and 30/60/90 milestones.
 
-Keep the pilot small. Both approaches should identify one primary KPI, an accountable owner, and where a person reviews or decides before AI output reaches customers, production, or a final decision.
+Keep the pilot small. Your plan should identify one primary KPI, an accountable owner, and where a person reviews or decides before AI output reaches customers, production, or a final decision.
 
 <div class="coach-panel">
 
-### Option A - Use AI Impact Coach
+### Use AI Impact Coach
 
 ```text
 Use the ai-impact-coach skill to draft my 90-day plan.
@@ -639,36 +511,9 @@ Use the ai-impact-coach skill to draft my 90-day plan.
 
 Review the draft and download the **Word document the coach creates**. Check the accountable owner, pilot scope, and any placeholders.
 
-Then go to [Your core workshop is complete](#your-core-workshop-is-complete). **Skip Option B.**
-
 </div>
 
-### Option B - Use the sample prompts
-
-Use your confirmed decisions to draft the plan:
-
-```text
-Here are my confirmed workshop decisions:
-[paste your problem, current systems, aspiration, primary metric,
-two initiatives, chosen 90-day focus, main risk and mitigation,
-and out-of-scope line]
-
-Draft a focused 90-day plan with five sections:
-Strategic Intent, Value Hypothesis, Proof of Value, Actions, and Storytelling.
-
-Use Microsoft AI capabilities that fit my current systems.
-Write the Value Hypothesis as "If we ..., then we will ..., because ...".
-Include one primary KPI, the smallest viable pilot, what is out of scope,
-a human judgment point, an accountable owner, and the first 1–2 actions
-for the first 30 days.
-In Storytelling, explain repeatability and choose the Frontier pattern:
-human with assistant, human-agent teams, or human-led, agent-operated.
-Add one milestone each for days 30, 60, and 90.
-Use placeholders for unknown facts, baselines, targets, or owners.
-If the baseline is unknown, include measuring it in the first 30 days.
-```
-
-Check the draft against this framework, then save your plan in Word, OneNote, Copilot Pages, or your chosen tool.
+Use this framework to check the coach's draft:
 
 | Section | What to include |
 | --- | --- |
@@ -693,6 +538,8 @@ Use the example for structure, not as your answer. Your plan should reflect your
 
 </details>
 
+Then go to [Your core workshop is complete](#your-core-workshop-is-complete).
+
 </div>
 
 </details>
@@ -701,7 +548,7 @@ Use the example for structure, not as your answer. Your plan should reflect your
 
 ## Your core workshop is complete
 
-**After completing Step 5, you can stop here.** Download the coach's Word document or save the plan in your chosen tool before leaving.
+**After completing Step 5, you can stop here.** Download the coach's Word document before leaving.
 
 If you have time, continue with the optional review and executive pitch below.
 
@@ -724,7 +571,7 @@ If you have time, continue with the optional review and executive pitch below.
 
 <div class="coach-panel">
 
-### Option A - Use AI Impact Coach
+### Use AI Impact Coach
 
 ```text
 Use the ai-impact-coach skill to review my draft plan.
@@ -732,33 +579,9 @@ Use the ai-impact-coach skill to review my draft plan.
 
 If your draft isn't already in the task, share it when the coach asks. Choose which suggested edits to accept. If the coach created your Word plan, it will update that document; download the latest version.
 
-Then [continue to Step 7](#step-7-create-a-1-minute-executive-pitch) if you have time, or [finish the workshop](#outcome-of-this-exercise). **Skip Option B.**
+Then [continue to Step 7](#step-7-create-a-1-minute-executive-pitch) if you have time, or [finish the workshop](#outcome-of-this-exercise).
 
 </div>
-
-### Option B - Use the sample prompts
-
-Paste your draft into this prompt:
-
-```text
-Here is my draft 90-day plan:
-[paste your draft]
-
-Review it as a skeptical executive sponsor. Give me three focused critiques:
-1. The riskiest assumption in the value hypothesis.
-2. Whether the scope and one primary metric demonstrate business impact.
-3. Whether ownership and the first 30-day actions are clear and practical.
-
-Suggest exact tighter wording for the weakest 1–2 lines.
-Do not invent supporting facts or numbers.
-```
-
-If your draft is only available as an image, attach a screenshot instead of pasting the text:
-
-- **Windows:** Press **Windows + Shift + S**.
-- **Mac:** Press **Command + Shift + 4**.
-
-Choose the edits you agree with and update your saved plan yourself.
 
 </div>
 
@@ -777,7 +600,7 @@ Choose the edits you agree with and update your saved plan yourself.
 
 <div class="coach-panel">
 
-### Option A - Use AI Impact Coach
+### Use AI Impact Coach
 
 ```text
 Use the ai-impact-coach skill to build my 1-minute pitch.
@@ -785,26 +608,9 @@ Use the ai-impact-coach skill to build my 1-minute pitch.
 
 Tell the coach who your stakeholder is and refine the pitch so it sounds like you. If the coach created your Word plan, it will add the pitch to that document; download the final version.
 
-Then [finish the workshop](#outcome-of-this-exercise). **Skip Option B.**
+Then [finish the workshop](#outcome-of-this-exercise).
 
 </div>
-
-### Option B - Use the sample prompts
-
-```text
-Based on my 90-day plan:
-[paste your revised 90-day plan or summary here]
-
-Write a 1-minute pitch, about 130–160 words, for:
-[describe your stakeholder, such as the Chief Operating Officer]
-
-Include the business problem, the 90-day approach, expected business impact,
-how success will be measured, and the ask or first step with its owner.
-Make it clear, compelling, and suitable for this stakeholder.
-Use only facts and metrics from my plan.
-```
-
-Refine the pitch so it sounds like you, then add it to your saved plan.
 
 </div>
 
